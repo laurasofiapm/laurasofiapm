@@ -1,16 +1,26 @@
-## Hi there 👋
+## Hi, I'm Laura Sofía Preciado! 👋
 
-<!--
-**laurasofiapm/laurasofiapm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+I'm a Mechatronics Engineering student at Universidad EAN, interested in data analytics, software development, and technology. I enjoy learning how to solve problems through programming, data analysis, and practical projects. I'm currently strengthening my skills and building projects to apply what I learn.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Technologies & Tools
+Programming: Python, Java
+Data Analytics: Power BI, Excel
+Databases: SQL, SQLite
+Development Tools: Git, GitHub, VS Code
+Currently learning and developing practical projects with these technologies.
+
+🚀 Featured Projects
+Customer Service Analytics: Power BI dashboard to analyze customer service operations, performance indicators, and customer satisfaction. (In progress)
+ServiceDesk Lite: Python and SQLite application for managing customer service requests. (Planned)
+
+🎯 Areas of Interest
+Data Analytics
+Business Intelligence
+Software Development
+Database Management
+Process Automation
+
+📫 Connect with me
+LinkedIn: My LinkedIn Profile
+GitHub: @laurasofiapm
